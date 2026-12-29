@@ -1,0 +1,5 @@
+age_group,youngest,oldest,appointments,avg_treatment_cost
+Under 30,17,29,60,2521.50
+30-49,30,48,75,2851.69
+50-64,50,63,44,2948.77
+65 and over,67,73,21,2682.73

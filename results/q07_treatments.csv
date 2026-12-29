@@ -1,0 +1,6 @@
+treatment_type,bills,total_billed,total_paid,pct_paid
+Chemotherapy,49,128855.68,32607.26,25.3
+MRI,36,116098.16,43064.42,37.1
+X-Ray,41,110653.67,47978.78,43.4
+Physiotherapy,36,99418.10,32251.38,32.4
+ECG,38,96224.24,17523.06,18.2

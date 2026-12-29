@@ -1,0 +1,5 @@
+doctor_id,first_name,last_name,hospital_branch,total_billed
+D005,Sarah,Taylor,Central Hospital,82696.48
+D006,Alex,Davis,Central Hospital,69586.10
+D001,David,Taylor,Westside Clinic,66585.39
+D002,Jane,Davis,Eastside Clinic,59803.46
